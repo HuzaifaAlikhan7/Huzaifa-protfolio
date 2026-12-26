@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Huzaifa Ali Khan | AI Automation Specialist &amp; n8n Developer</title>
+<meta name="description" content="Huzaifa Ali Khan builds n8n workflows, AI chat and voice automation, CRM and lead management systems, and business websites. Based in Islamabad.">
+<meta property="og:title" content="Huzaifa Ali Khan | AI Automation Specialist &amp; n8n Developer">
+<meta property="og:description" content="n8n workflows, lead management and business websites.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Huzaifa Ali Khan","jobTitle":"AI Automation Specialist","email":"fitvaults@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Islamabad","addressCountry":"PK"},"sameAs":["https://www.fiverr.com/huzaifa_alikhan"]}</script>
+<style>
+@font-face{font-family:Bric;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/files/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Inst;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/instrument-sans@5/files/instrument-sans-latin-wght-normal.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--navy:#1b1046;--deep:#0f0830;--sun:#ffb000;--mist:#f4f1ff;--white:#fff;--soft:#504a70;--line:#dcd6f2;--pale:#c9c1ee}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{font:400 1.0625rem/1.6 Inst,system-ui,sans-serif;background:var(--mist);color:var(--navy)}
+.w{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:Bric,system-ui,sans-serif;line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5.2vw,4.2rem);font-weight:750}
+h2{font-size:clamp(2.1rem,4.4vw,3.4rem);font-weight:720}
+h3{font-size:1.45rem;font-weight:680}
+p{max-width:60ch}a{color:inherit;text-underline-offset:.22em}ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn{display:inline-block;font:700 1rem Inst,system-ui,sans-serif;background:var(--sun);color:var(--deep);border:2px solid var(--sun);border-radius:99px;padding:.7rem 1.4rem;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.06)}.btn.line{background:none;color:var(--white);border-color:#6a57b8}
+.top{background:var(--navy);color:var(--white);padding-bottom:clamp(3rem,6vw,5rem)}
+header.w{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem;padding-block:1.3rem}
+.name{font-family:Bric,sans-serif;font-weight:750;font-size:1.2rem;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.5rem}
+nav a{text-decoration:none;font-weight:500}nav a:hover{color:var(--sun)}
+nav .go{border:2px solid #6a57b8;border-radius:99px;padding:.25rem 1rem}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem 4rem;align-items:center;padding-block:clamp(2rem,5vw,3.5rem)}
+.hero p{color:var(--pale);font-size:1.15rem;margin-bottom:1.4rem}
+.acts{display:flex;flex-wrap:wrap;gap:.7rem}
+.demo>p{color:var(--pale);font-weight:600;margin-bottom:1rem}
+.board{display:grid;grid-template-columns:minmax(0,19rem) 5rem minmax(0,1fr)}
+.picks{display:grid;gap:.7rem;align-content:center}
+.picks button{text-align:left;font:inherit;line-height:1.4;color:var(--white);background:none;border:2px solid #4a3a8c;border-radius:14px;padding:.9rem 1.1rem;cursor:pointer}
+.picks b{display:block}.picks span{font-size:.9rem;color:var(--pale)}
+.picks button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--deep)}
+.picks button[aria-pressed=true] span{color:var(--deep)}
+.wire{position:relative;align-self:center;height:3px;background:#4a3a8c}
+.wire i{position:absolute;top:50%;left:0;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:var(--sun);opacity:0}
+.run .wire i{animation:travel .7s ease-in-out forwards}
+@keyframes travel{0%{left:0;opacity:1}100%{left:100%;opacity:1}}
+.outs{background:var(--white);color:var(--navy);border-radius:20px;padding:clamp(1.1rem,2.5vw,1.9rem);display:grid;gap:1.2rem}
+.out h3{font-family:Inst,sans-serif;font-size:.95rem;letter-spacing:0;margin-bottom:.45rem}
+.sheet{width:100%;border-collapse:collapse;font-size:.92rem;table-layout:fixed}
+.sheet th,.sheet td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;overflow-wrap:anywhere}
+.sheet th{background:var(--mist)}
+.box{background:var(--mist);border-radius:10px;padding:.75rem 1rem;font-size:.95rem}
+.run .out{animation:arrive .45s both}.run .out:nth-child(1){animation-delay:.65s}.run .out:nth-child(2){animation-delay:.95s}.run .out:nth-child(3){animation-delay:1.25s}
+@keyframes arrive{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.pad{padding-block:clamp(3.5rem,8vw,6.5rem)}.white{background:var(--white)}
+.head{display:grid;gap:.8rem;margin-bottom:2.5rem;align-content:start}.head p{color:var(--soft)}
+.work{background:var(--navy);color:var(--white);border-radius:24px;padding:clamp(1.2rem,3vw,2.5rem);margin-bottom:1.5rem}
+.info{display:grid;grid-template-columns:1fr 1.3fr;gap:1rem 3rem}
+.info p{color:var(--pale)}.info .solve{color:var(--white);font-weight:650;font-size:1.15rem;margin-top:0}
+.kind{display:inline-block;margin-top:.6rem;font-size:.85rem;font-weight:700;border:2px solid var(--line);border-radius:99px;padding:.05rem .7rem}
+.shot{display:block;position:relative;width:100%;border:0;padding:0;margin-block:1.5rem;background:var(--deep);border-radius:14px;cursor:zoom-in}
+.scroll{display:block;overflow-x:auto;border-radius:14px}.shot img{display:block;width:100%;height:auto}
+.shot .tag{position:absolute;right:.6rem;top:-.8rem;background:var(--sun);color:var(--deep);font:700 .8rem Inst,sans-serif;border-radius:99px;padding:.2rem .8rem}
+.route{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;counter-reset:r}
+.route li{font-weight:600;font-size:.95rem;counter-increment:r}
+.route li::before{content:counter(r);display:inline-grid;place-items:center;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--sun);color:var(--deep);font-size:.75rem;margin-right:.4rem}
+.want{display:inline-block;margin-top:1.4rem;color:var(--sun);font-weight:700}
+.sub{margin-block:3rem 1.25rem}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.more article{background:var(--white);border-radius:20px;padding:1.8rem}
+.more p{color:var(--soft);margin-block:1rem}.more li{padding-block:.45rem;border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1.6fr;gap:2rem 4rem}
+.svc li{padding-block:1.3rem;border-top:2px solid var(--line)}.svc p{color:var(--soft);margin-top:.4rem}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem)}
+.role ul{margin-top:1rem}.role li{padding-block:.55rem;border-bottom:1px solid var(--line)}
+.cred{margin-top:2.5rem;background:var(--white);border-left:8px solid var(--sun);border-radius:14px;padding:1.4rem 1.6rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.8rem;counter-reset:s}
+.steps li{counter-increment:s;border-top:4px solid var(--sun);padding-top:1rem}
+.steps h3::before{content:counter(s) ". "}.steps p{color:var(--soft);margin-top:.4rem}
+dl{display:grid;grid-template-columns:10rem 1fr;margin-top:1.5rem}dt,dd{padding-block:.8rem;border-top:1px solid var(--line)}dt{font-weight:700}
+.contact{background:var(--navy);color:var(--white)}.contact p{color:var(--pale);margin-top:1rem}
+.contact .mail{font-size:1.4rem;font-weight:650;color:var(--sun)}
+.contact form{display:grid;gap:1rem}label{display:grid;gap:.3rem;font-weight:600}
+input,textarea{width:100%;font:inherit;color:var(--navy);background:var(--white);border:2px solid transparent;border-radius:10px;padding:.7rem .8rem}
+.contact small{color:var(--pale)}.contact form .btn{justify-self:start}
+footer{background:var(--deep);color:var(--pale);padding-block:1.5rem;font-size:.95rem}
+dialog{margin:auto;width:96vw;max-width:1344px;max-height:92vh;border:0;border-radius:14px;background:var(--deep);padding:.75rem}
+dialog::backdrop{background:#050916d9}dialog form{text-align:right;margin-bottom:.6rem}
+dialog div{overflow:auto}dialog img{display:block;width:100%;min-width:760px;height:auto}
+@media(max-width:860px){
+.hero,.info,.more,.split,.cols{grid-template-columns:minmax(0,1fr)}
+.board{grid-template-columns:minmax(0,1fr)}
+.wire{width:3px;height:2.5rem;justify-self:center}.wire i{left:50%;top:0}
+.run .wire i{animation-name:drop}@keyframes drop{0%{top:0;opacity:1}100%{top:100%;opacity:1}}
+.steps{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){.steps,dl{grid-template-columns:1fr}dd{border-top:0;padding-top:0}.sheet th,.sheet td{font-size:.8rem;padding:.35rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+header.w{position:static}
+@media(max-width:860px){.shot img{min-width:760px}}
+dialog img{min-width:1200px}
+
+/* premium layer */
+:root{--violet:#6c3cf0;--coral:#ff5c7a;--teal:#16d3ae}
+#bar{position:fixed;inset:0 0 auto;height:4px;z-index:30;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--violet),var(--coral),var(--sun))}
+.nav{position:sticky;top:0;z-index:20;background:#0f0830f2;color:#fff;border-bottom:1px solid #ffffff1a}
+header.w{padding-block:.8rem}nav .btn{padding:.35rem 1rem;color:var(--deep)}nav .btn:hover{color:var(--deep)}
+.hero{color:#fff;padding-block:clamp(2.5rem,6vw,5rem) 2rem;background:radial-gradient(60rem 36rem at 85% 10%,#6c3cf099,transparent 70%),radial-gradient(40rem 30rem at 0% 100%,#ff5c7a55,transparent 70%),radial-gradient(30rem 24rem at 55% 110%,#16d3ae33,transparent 70%),var(--deep)}
+.herog{display:grid;grid-template-columns:1fr 1.1fr;gap:2rem 3rem;align-items:center}
+.herog h1{margin:0 0 1.2rem}.herog p{color:var(--pale);font-size:1.2rem;margin-bottom:1.6rem}
+.router{width:100%;height:auto;font-family:Inst,system-ui,sans-serif}
+.router text{fill:#fff;font-size:13px;font-weight:600}.router .b{font-size:14px;font-weight:700}.router .s{font-size:11px;font-weight:400;fill:#c9c1ee}.router .core{text-anchor:middle;font-size:15px;font-weight:700}
+.node{fill:#ffffff12;stroke:#ffffff30}.wirep{fill:none;stroke-width:1.6;opacity:.5}
+.halo{fill:none;stroke:#8f7bff;stroke-width:1.5;animation:halo 2.4s ease-out infinite;transform-origin:270px 181px}
+@keyframes halo{from{transform:scale(.8);opacity:1}to{transform:scale(1.3);opacity:0}}
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.5rem;justify-content:center}
+.tools li{border:1px solid #ffffff2e;border-radius:99px;padding:.3rem .95rem;font-size:.92rem;color:var(--pale)}
+.solver{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:1.5rem}
+.tabs{display:grid;gap:.6rem;align-content:start}
+.tabs button{font:650 1rem/1.35 Inst,system-ui,sans-serif;text-align:left;color:var(--navy);background:#fff;border:2px solid var(--line);border-left:8px solid var(--c);border-radius:12px;padding:.9rem 1rem;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);border-left-color:var(--c);color:#fff}
+.panel{background:#fff;border-radius:24px;padding:clamp(1.4rem,3vw,2.6rem);border-top:8px solid var(--c);height:100%}
+.panel[hidden]{display:none}.two{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 2.5rem}.two p{color:var(--soft);margin-top:.6rem}
+.chain{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin-block:2rem 1rem}
+.chain li{position:relative;border:2px solid var(--c);border-radius:10px;padding:.55rem .9rem;font-weight:650}
+.chain li+li::before{content:"";position:absolute;right:100%;top:50%;width:2rem;height:2px;background:var(--c)}
+.dark{background:radial-gradient(50rem 30rem at 100% 0,#6c3cf077,transparent 70%),var(--navy);color:#fff}.dark .head p{color:var(--pale)}
+.work{background:linear-gradient(135deg,#2a1668,#0f0830 65%)}.work:nth-of-type(2){background:linear-gradient(135deg,#4a1650,#0f0830 65%)}.work:nth-of-type(3){background:linear-gradient(135deg,#0b4a52,#0f0830 65%)}
+.calc{background:linear-gradient(120deg,#6c3cf0,#c23c9a 60%,#e8506a);color:#fff}.calc .head p{color:#fff}
+.panelc{background:#fff;color:var(--navy);border-radius:24px;padding:clamp(1.3rem,3vw,2.2rem);display:grid;gap:.6rem;box-shadow:0 30px 60px #1b104666}
+.panelc label{display:flex;justify-content:space-between;gap:1rem}output{color:var(--violet);font-weight:700}
+input[type=range]{padding:0;accent-color:var(--violet);margin-bottom:.8rem}
+.result{border-top:2px solid var(--line);padding-top:1rem;font-weight:650}.result b{display:block;font:800 4.5rem/1 Bric,system-ui,sans-serif;color:var(--violet)}
+.panelc small{color:var(--soft)}.panelc .btn{justify-self:start;margin-top:.6rem}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
+.bento article{grid-column:span 2;border-radius:22px;padding:1.8rem;min-height:12rem;display:flex;flex-direction:column;justify-content:flex-end;gap:.6rem}
+.bento .s0,.bento .s1{grid-column:span 3}
+.s0{background:var(--violet);color:#fff}.s1{background:var(--coral);color:var(--deep)}.s2{background:var(--teal);color:var(--deep)}.s3{background:var(--sun);color:var(--deep)}.s4{background:var(--navy);color:#fff}
+details{border-bottom:2px solid var(--line);padding-block:1rem}summary{cursor:pointer;font-weight:700;font-size:1.12rem}details p{color:var(--soft);margin-top:.6rem}
+.contact{background:radial-gradient(40rem 30rem at 0 0,#6c3cf088,transparent 70%),radial-gradient(30rem 24rem at 100% 100%,#ff5c7a44,transparent 70%),var(--deep)}
+#float{position:fixed;right:1rem;bottom:1rem;z-index:15;box-shadow:0 10px 30px #0f083066;visibility:hidden}#float.on{visibility:visible}
+@media(max-width:860px){.herog,.solver,.two{grid-template-columns:minmax(0,1fr)}.bento article,.bento .s0,.bento .s1{grid-column:1/-1}nav a:not(.btn){display:none}header.w{flex-wrap:nowrap}.chain{flex-direction:column;align-items:flex-start;gap:1rem}.chain li+li::before{right:auto;left:1.2rem;bottom:100%;top:auto;width:2px;height:1rem}}
+.hero{display:block}
+.btn.want{color:var(--deep);margin-top:1rem}
+.herog h1{font-size:clamp(2.6rem,5vw,4.3rem)}
+</style>
+</head>
+<body>
+<div id="bar" aria-hidden="true"></div>
+<div class="nav"><header class="w"><a class="name" href="#home">Huzaifa Ali Khan</a><nav aria-label="Main"><a href="#problems">Problems</a><a href="#projects">Projects</a><a href="#calculator">Time saved</a><a href="#services">Services</a><a href="#about">About</a><a class="btn" href="#contact">Start a project</a></nav></header></div>
+<div class="hero" id="home"><div class="w herog">
+<div><h1>Stop losing customers to slow replies and busywork.</h1><p>I build AI and n8n systems that answer enquiries, file the details and tell your team who to call first.</p>
+<div class="acts"><a class="btn" href="#problems">Find your problem</a><a class="btn line" href="#demo">Watch it work</a></div></div>
+<svg class="router" viewBox="0 0 520 362" role="img" aria-label="Form, WhatsApp, call and email enquiries pass through an AI workflow, which replies, saves them to the CRM and alerts the team"><path d="M172 46 C212 46 200 181 232 181" stroke="#ffb23e" class="wirep"/><circle class="dot" r="4.5" fill="#ffb23e"><animateMotion dur="2.4s" begin="-0.0s" repeatCount="indefinite" path="M172 46 C212 46 200 181 232 181"/></circle><rect x="2" y="22" width="170" height="48" rx="12" class="node"/><circle cx="20" cy="46" r="5" fill="#ffb23e"/><text x="34" y="50.5">Website form</text><path d="M172 136 C212 136 200 181 232 181" stroke="#16d3ae" class="wirep"/><circle class="dot" r="4.5" fill="#16d3ae"><animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite" path="M172 136 C212 136 200 181 232 181"/></circle><rect x="2" y="112" width="170" height="48" rx="12" class="node"/><circle cx="20" cy="136" r="5" fill="#16d3ae"/><text x="34" y="140.5">WhatsApp message</text><path d="M172 226 C212 226 200 181 232 181" stroke="#ff5c7a" class="wirep"/><circle class="dot" r="4.5" fill="#ff5c7a"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M172 226 C212 226 200 181 232 181"/></circle><rect x="2" y="202" width="170" height="48" rx="12" class="node"/><circle cx="20" cy="226" r="5" fill="#ff5c7a"/><text x="34" y="230.5">Missed call</text><path d="M172 316 C212 316 200 181 232 181" stroke="#8f7bff" class="wirep"/><circle class="dot" r="4.5" fill="#8f7bff"><animateMotion dur="2.4s" begin="-1.7999999999999998s" repeatCount="indefinite" path="M172 316 C212 316 200 181 232 181"/></circle><rect x="2" y="292" width="170" height="48" rx="12" class="node"/><circle cx="20" cy="316" r="5" fill="#8f7bff"/><text x="34" y="320.5">Email</text><path d="M308 181 C345 181 330 91 360 91" stroke="#16d3ae" class="wirep"/><circle class="dot" r="4.5" fill="#16d3ae"><animateMotion dur="1.8s" begin="-0.0s" repeatCount="indefinite" path="M308 181 C345 181 330 91 360 91"/></circle><rect x="360" y="61" width="158" height="60" rx="12" class="node"/><rect x="360" y="73" width="4" height="36" fill="#16d3ae"/><text x="376" y="88" class="b">Reply sent</text><text x="376" y="106" class="s">Answer drafted and sent</text><path d="M308 181 C345 181 330 181 360 181" stroke="#8f7bff" class="wirep"/><circle class="dot" r="4.5" fill="#8f7bff"><animateMotion dur="1.8s" begin="-0.5s" repeatCount="indefinite" path="M308 181 C345 181 330 181 360 181"/></circle><rect x="360" y="151" width="158" height="60" rx="12" class="node"/><rect x="360" y="163" width="4" height="36" fill="#8f7bff"/><text x="376" y="178" class="b">Saved to CRM</text><text x="376" y="196" class="s">Details filed for you</text><path d="M308 181 C345 181 330 271 360 271" stroke="#ffb23e" class="wirep"/><circle class="dot" r="4.5" fill="#ffb23e"><animateMotion dur="1.8s" begin="-1.0s" repeatCount="indefinite" path="M308 181 C345 181 330 271 360 271"/></circle><rect x="360" y="241" width="158" height="60" rx="12" class="node"/><rect x="360" y="253" width="4" height="36" fill="#ffb23e"/><text x="376" y="268" class="b">Team alerted</text><text x="376" y="286" class="s">Hot leads flagged</text><circle cx="270" cy="181" r="50" class="halo"/><circle cx="270" cy="181" r="39" fill="url(#g)"/><text x="270" y="178" class="core">AI +</text><text x="270" y="196" class="core">n8n</text><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7b4dff"/><stop offset="1" stop-color="#ff5c7a"/></linearGradient></defs></svg>
+</div>
+<ul class="w tools" aria-label="Tools I work with"><li>n8n</li><li>AI agents</li><li>CRMs</li><li>Google Sheets</li><li>Email</li><li>Calendars</li><li>APIs and webhooks</li></ul></div>
+<main>
+<section class="pad" id="problems"><div class="w"><div class="head"><h2>What’s slowing your business down?</h2><p>Pick the one that sounds like you.</p></div><div class="solver"><div class="tabs" role="tablist" aria-label="Problems" aria-orientation="vertical"><button type="button" role="tab" id="t0" aria-controls="p0" aria-selected="true" style="--c:#ff5c7a">Leads go cold before I reply</button><button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="false" style="--c:#8f7bff">I miss calls when I’m busy</button><button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" style="--c:#16d3ae">I copy data by hand all day</button><button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" style="--c:#ffb23e">Follow-ups get forgotten</button><button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" style="--c:#4cb8ff">My website brings no enquiries</button></div><div><div class="panel" role="tabpanel" id="p0" aria-labelledby="t0" style="--c:#ff5c7a"><div class="two"><div><h3>What happens now</h3><p>Someone fills in your form and waits hours for an answer. They contact another business.</p></div><div><h3>What I build</h3><p>An instant reply that uses their details, a priority score and an alert to you.</p></div></div><ol class="chain"><li>Form</li><li>AI score</li><li>Reply</li><li>Alert you</li></ol><a class="btn want" href="#contact" data-ask="My problem: Leads go cold before I reply.">Solve this for me</a></div><div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" style="--c:#8f7bff" hidden><div class="two"><div><h3>What happens now</h3><p>The phone rings while you are with a customer or closed, and the caller does not try again.</p></div><div><h3>What I build</h3><p>A voice agent that answers, takes details, checks your calendar and books a time.</p></div></div><ol class="chain"><li>Call</li><li>Voice agent</li><li>Calendar</li><li>Booking</li></ol><a class="btn want" href="#contact" data-ask="My problem: I miss calls when I’m busy.">Solve this for me</a></div><div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" style="--c:#16d3ae" hidden><div class="two"><div><h3>What happens now</h3><p>You retype names and numbers from emails and forms into sheets or your CRM.</p></div><div><h3>What I build</h3><p>A workflow that reads each enquiry and files it in the right place.</p></div></div><ol class="chain"><li>Email or form</li><li>Extract</li><li>Check</li><li>CRM or sheet</li></ol><a class="btn want" href="#contact" data-ask="My problem: I copy data by hand all day.">Solve this for me</a></div><div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" style="--c:#ffb23e" hidden><div class="two"><div><h3>What happens now</h3><p>Quotes go out and nobody checks back, so interested people drift away.</p></div><div><h3>What I build</h3><p>Timed follow-ups based on each lead’s status, with a reminder when you need to step in.</p></div></div><ol class="chain"><li>Quote sent</li><li>Wait</li><li>Follow up</li><li>Remind you</li></ol><a class="btn want" href="#contact" data-ask="My problem: Follow-ups get forgotten.">Solve this for me</a></div><div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" style="--c:#4cb8ff" hidden><div class="two"><div><h3>What happens now</h3><p>Visitors look around and leave because the page is unclear or awkward on a phone.</p></div><div><h3>What I build</h3><p>A fast, responsive website or landing page with one clear next step.</p></div></div><ol class="chain"><li>Visitor</li><li>Clear page</li><li>Enquiry</li><li>Your inbox</li></ol><a class="btn want" href="#contact" data-ask="My problem: My website brings no enquiries.">Solve this for me</a></div></div></div></div></section>
+<section class="pad dark" id="demo"><div class="w"><div class="head"><h2>Watch an enquiry get handled</h2><p>Choose a sample message. The data is made up.</p></div><div class="board" id="board">
+<div class="picks" role="group" aria-label="Sample enquiries">
+<button type="button" aria-pressed="true" data-i="0"><b>Property viewing</b><span>“Can I see the 3-bed flat on Saturday?”</span></button>
+<button type="button" aria-pressed="false" data-i="1"><b>Legal consultation</b><span>“I need advice on a rental dispute.”</span></button>
+<button type="button" aria-pressed="false" data-i="2"><b>Website quote</b><span>“What would a five-page site cost?”</span></button>
+</div>
+<div class="wire" aria-hidden="true"><i></i></div>
+<div class="outs" aria-live="polite">
+<div class="out"><h3>Saved to your sheet</h3><table class="sheet"><thead><tr><th>Name</th><th>Needs</th><th>Priority</th></tr></thead><tbody><tr><td id="n">Sara</td><td id="d">Flat viewing</td><td id="p">High</td></tr></tbody></table></div>
+<div class="out"><h3>Reply sent to the enquirer</h3><p class="box" id="r">Hi Sara, thanks for asking about the 3-bed flat. What time on Saturday suits you?</p></div>
+<div class="out"><h3>Alert sent to your team</h3><p class="box" id="a">High priority: Sara wants a viewing on Saturday.</p></div>
+</div>
+</div>
+</div></div></section>
+<section class="pad" id="projects"><div class="w"><div class="head"><h2>Systems I can build for you</h2><p>The diagrams use made-up sample data.</p></div>
+<article class="work">
+<div class="info"><div><h3>Lead management automation</h3><span class="kind">Concept</span></div><div><p class="solve">For teams that lose enquiries between the website and the inbox.</p><p>A form feeds n8n, which checks each lead, saves it to your CRM or sheet, emails the enquirer and alerts your team.</p></div></div>
+<button class="shot" type="button" data-full="assets/lead-management-flow.webp" aria-label="Enlarge the Lead management automation diagram"><span class="scroll"><img src="assets/lead-management-flow.webp" width="2448" height="452" alt="Workflow from website form to sales team alert"></span><span class="tag">Enlarge</span></button>
+<ol class="route" aria-label="Steps"><li>Web form</li><li>n8n</li><li>Validate</li><li>CRM and sheet</li><li>Email</li><li>Team alert</li></ol>
+<a class="want" href="#contact" data-ask="I want something like: Lead management automation">I want this for my business</a>
+</article><article class="work">
+<div class="info"><div><h3>AI lead qualification and follow-up</h3><span class="kind">Concept</span></div><div><p class="solve">For sales teams spending hours sorting good leads from weak ones.</p><p>AI reads each enquiry and scores its fit. Strong leads go to sales with a personalised reply, and the rest join a nurture sequence.</p></div></div>
+<button class="shot" type="button" data-full="assets/lead-qualification-flow.webp" aria-label="Enlarge the AI lead qualification and follow-up diagram"><span class="scroll"><img src="assets/lead-qualification-flow.webp" width="2000" height="356" alt="Workflow scoring leads and routing them to sales or nurture"></span><span class="tag">Enlarge</span></button>
+<ol class="route" aria-label="Steps"><li>Capture</li><li>AI analysis</li><li>Score</li><li>Route</li><li>Follow up</li><li>Notify</li></ol>
+<a class="want" href="#contact" data-ask="I want something like: AI lead qualification and follow-up">I want this for my business</a>
+</article><article class="work">
+<div class="info"><div><h3>AI voice receptionist</h3><span class="kind">Concept</span></div><div><p class="solve">For businesses that miss calls while busy or closed.</p><p>An agent answers, works out what the caller needs, checks the calendar, books a slot and sends a confirmation.</p></div></div>
+<button class="shot" type="button" data-full="assets/voice-receptionist-flow.webp" aria-label="Enlarge the AI voice receptionist diagram"><span class="scroll"><img src="assets/voice-receptionist-flow.webp" width="2000" height="327" alt="Workflow from incoming call to confirmed appointment"></span><span class="tag">Enlarge</span></button>
+<ol class="route" aria-label="Steps"><li>Call</li><li>AI agent</li><li>Calendar check</li><li>Booking</li><li>Sheet sync</li><li>Confirmation</li></ol>
+<a class="want" href="#contact" data-ask="I want something like: AI voice receptionist">I want this for my business</a>
+</article>
+<h3 class="sub">Workflow builds</h3><div class="more">
+<article><h3>Real estate lead management</h3><span class="kind">Workflow build</span><p>Captures enquiries, qualifies potential clients, organises their details and keeps follow-ups moving. Built with n8n, a CRM and Google Sheets.</p><ul><li>Automated lead capture</li><li>Lead qualification</li><li>CRM integration</li><li>Automated notifications</li></ul></article>
+<article><h3>Law firm enquiry automation</h3><span class="kind">Workflow build</span><p>Handles incoming client enquiries so people hear back sooner. Uses a web form, Google Sheets and email.</p><ul><li>Instant acknowledgement email</li><li>Lawyer notification</li><li>Appointment booking</li><li>Follow-up reminders</li></ul></article>
+</div>
+</div></section>
+<section class="pad calc" id="calculator"><div class="w cols"><div class="head"><h2>How much time is manual work costing you?</h2><p>Move the sliders to match your business.</p></div>
+<div class="panelc"><label for="c1">Enquiries or tasks a week <output id="o1">50</output></label><input id="c1" type="range" min="5" max="500" step="5" value="50">
+<label for="c2">Minutes each one takes by hand <output id="o2">8</output></label><input id="c2" type="range" min="1" max="30" value="8">
+<label for="c3">Share you think could be automated <output id="o3">60%</output></label><input id="c3" type="range" min="10" max="90" step="5" value="60">
+<p class="result" aria-live="polite"><b id="hrs">17</b> hours a month you could get back</p><small>An estimate from your own numbers, not a promised result.</small>
+<a class="btn want" id="calccta" href="#contact">Talk about these hours</a></div></div></section>
+<section class="pad white" id="services"><div class="w"><div class="head"><h2>What I can take off your plate</h2></div><div class="bento"><article class="s0"><h3>AI workflow automation</h3><p>Repeated tasks run by themselves, with your apps connected through n8n.</p></article><article class="s1"><h3>CRM and lead management</h3><p>Leads are collected, qualified and routed. Records update, your team is notified and follow-ups go out.</p></article><article class="s2"><h3>AI voice and chat automation</h3><p>Customer questions are handled, lead details captured and appointments booked.</p></article><article class="s3"><h3>API and webhook integrations</h3><p>Tools that don’t talk to each other start passing data.</p></article><article class="s4"><h3>Business websites</h3><p>Responsive, search-friendly websites and landing pages built to turn visitors into enquiries.</p></article></div></div></section>
+<section class="pad"><div class="w"><div class="head"><h2>How we’ll work</h2></div><ol class="steps">
+<li><h3>Discover</h3><p>I learn how your business runs and where time is lost.</p></li>
+<li><h3>Plan</h3><p>We agree which tasks are worth automating.</p></li>
+<li><h3>Build</h3><p>I build the workflow and connect your tools.</p></li>
+<li><h3>Improve</h3><p>We test it, fix what’s rough and refine it.</p></li>
+</ol></div></section>
+<section class="pad white" id="about"><div class="w"><div class="cols">
+<div class="head"><h2>About me</h2>
+<p>I’m Huzaifa, an AI automation specialist in Islamabad with a background in web development.</p>
+<p>I help businesses spot repetitive work and turn it into reliable systems. Technology should make business simpler, faster and more efficient.</p></div>
+<div><h3>Skills</h3>
+<dl>
+<dt>Automation</dt><dd>n8n, workflow automation, webhooks, API integration, HTTP requests, JSON</dd>
+<dt>AI</dt><dd>AI agents, voice agents, prompt engineering, customer support, lead qualification</dd>
+<dt>Business systems</dt><dd>CRM automation, lead management, appointment booking, Google Sheets, notifications</dd>
+<dt>Web</dt><dd>WordPress, HTML, CSS, JavaScript, responsive design, on-page SEO, site optimisation</dd>
+</dl></div>
+</div>
+</div></section>
+<section class="pad" id="experience"><div class="w"><div class="head"><h2>Experience</h2></div><div class="cols">
+<div class="role"><h3>AI automation specialist and workflow developer</h3><ul><li>Built real estate automation workflows</li><li>Developed law firm enquiry automation</li><li>Worked with CRM and lead management systems</li><li>Integrated APIs and webhooks</li><li>Built automated lead qualification systems</li><li>Worked with n8n and Google Sheets integrations</li></ul></div>
+<div class="role"><h3>Freelance web developer</h3><ul><li>Developed 5+ websites</li><li>Delivered websites to 2 paying clients</li><li>Worked with HTML and CSS</li><li>Built business-focused web experiences</li><li>Focused on responsive design and usability</li></ul></div>
+</div>
+<div class="cred"><h3>WordPress Web Design certificate</h3><p>National Vocational &amp; Technical Training Commission (NAVTTC), Pakistan. June to July 2023, A+ grade.</p></div>
+</div></section>
+<section class="pad white"><div class="w split"><div class="head"><h2>Questions clients ask</h2></div><div><details><summary>Do I need to be technical?</summary><p>No. You tell me how the work is done today. I build it, test it and explain how to use it.</p></details><details><summary>Which tools can you connect?</summary><p>I work with n8n, CRMs, Google Sheets, email, calendars and AI services, plus APIs and webhooks. Tell me what you use and I’ll check it can connect.</p></details><details><summary>What if the AI gets something wrong?</summary><p>We test with sample data first, and we can keep a person in the loop for anything sensitive.</p></details><details><summary>How much does it cost?</summary><p>It depends on the task and the tools involved. Send me the details and I’ll suggest an approach.</p></details><details><summary>What should I send first?</summary><p>The task you repeat most, how often it happens and which apps you use.</p></details></div></div></section>
+<section class="pad contact" id="contact"><div class="w cols"><div><h2>Tell me the task you’re tired of.</h2><p>Describe what you do by hand today. I’ll suggest how to automate it.</p><p class="mail">fitvaults@gmail.com</p><p><a href="mailto:fitvaults@gmail.com">Email me</a> or <a href="https://www.fiverr.com/huzaifa_alikhan" target="_blank" rel="noopener">view my Fiverr profile</a></p></div>
+<form id="f">
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>Email<input type="email" name="email" autocomplete="email" required></label>
+<label>Business<input name="company" autocomplete="organization"></label>
+<label>What should happen automatically?<textarea name="details" rows="4" required></textarea></label>
+<div class="acts"><button class="btn">Open email draft</button><button type="button" class="btn line" id="copy">Copy message</button></div><p id="copied" role="status"></p>
+<small>This opens your email app with the message filled in. Nothing is sent until you send it.</small>
+</form></div></section>
+</main>
+<footer><div class="w">Huzaifa Ali Khan, AI automation specialist in Islamabad.</div></footer>
+<a id="float" class="btn" href="#contact">Start a project</a>
+<dialog id="zoom" aria-label="Project diagram"><form method="dialog"><button class="btn">Close</button></form><div><img alt=""></div></dialog>
+<script>
+const S=[["Sara","Flat viewing","High","Hi Sara, thanks for asking about the 3-bed flat. What time on Saturday suits you?","High priority: Sara wants a viewing on Saturday."],
+["Bilal","Legal advice","Medium","Hi Bilal, we’ve received your enquiry. Could you share a short summary of the dispute?","New consultation request from Bilal about a rental dispute."],
+["Ayesha","Website quote","Medium","Hi Ayesha, happy to help. What does your business do, and which five pages do you need?","Quote request from Ayesha: five-page website."]];
+const b=document.getElementById('board'),q=[...b.querySelectorAll('button')];
+q.forEach(x=>x.onclick=()=>{const s=S[x.dataset.i];q.forEach(y=>y.setAttribute('aria-pressed',y===x));
+['n','d','p','r','a'].forEach((id,i)=>document.getElementById(id).textContent=s[i]);
+b.classList.remove('run');void b.offsetWidth;b.classList.add('run')});
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
+location.href='mailto:fitvaults@gmail.com?subject='+encodeURIComponent('Automation enquiry from '+f.name)+'&body='+encodeURIComponent(f.details+'\n\n'+f.name+'\n'+f.email+'\n'+f.company)};
+</script>
+<script>
+const z=document.getElementById('zoom'),zi=z.querySelector('img');
+document.querySelectorAll('.shot').forEach(x=>x.onclick=()=>{zi.src=x.dataset.full;zi.alt=x.querySelector('img').alt;z.showModal()});
+document.querySelectorAll('.want').forEach(x=>x.onclick=()=>{const t=document.querySelector('#f textarea');if(!t.value)t.value=x.dataset.ask});
+z.onclick=e=>{if(e.target===z)z.close()};
+</script>
+<script>
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function pick(t){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
+tabs.forEach((t,i)=>{t.tabIndex=i?-1:0;t.onclick=()=>pick(t);t.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();const n=tabs[(i+d+tabs.length)%tabs.length];pick(n);n.focus()}}});
+const $=i=>document.getElementById(i);
+function calc(){const n=+$('c1').value,m=+$('c2').value,p=+$('c3').value,h=Math.round(n*m*52/12/60*p/100);$('o1').textContent=n;$('o2').textContent=m;$('o3').textContent=p+'%';$('hrs').textContent=h;$('calccta').dataset.ask=`We handle about ${n} tasks a week, ${m} minutes each. I’d like to save around ${h} hours a month.`}
+['c1','c2','c3'].forEach(i=>$(i).oninput=calc);calc();
+$('copy').onclick=async()=>{const f=new FormData($('f'));try{await navigator.clipboard.writeText(`To: fitvaults@gmail.com\n\n${f.get('details')}\n\n${f.get('name')}\n${f.get('email')}\n${f.get('company')}`);$('copied').textContent='Message copied. Paste it into an email.'}catch{$('copied').textContent='Could not copy. Email fitvaults@gmail.com instead.'}};
+addEventListener('scroll',()=>{const d=document.documentElement;$('bar').style.transform=`scaleX(${d.scrollTop/(d.scrollHeight-d.clientHeight)})`;$('float').classList.toggle('on',d.scrollTop>700&&$('contact').getBoundingClientRect().top>innerHeight)},{passive:true});
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){document.querySelector('.router').pauseAnimations();document.querySelectorAll('.dot').forEach(d=>d.remove())}
+</script>
+</body>
+</html>
